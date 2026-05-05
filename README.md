@@ -1,19 +1,23 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,19,27&height=200&section=header&text=Serhat%20Türedi&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Computer%20Technology&descSize=16&descColor=ffffff&descAlignY=55&animation=fadeIn)
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4285F4&center=true&vCenter=true&repeat=true&width=600&height=30&lines=Full-Stack+Web+Developer;Building+Scalable+&amp;+User-Centric+Web+Apps" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4285F4&center=true&vCenter=true&repeat=true&width=600&height=30&lines=Full-Stack+Developer+%F0%9F%92%BB;Python+%26+Django+Enthusiast;Building+Innovative+Web+Projects" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/serhaturedi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="mailto:turediserhat@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/serhaturedi"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=serhaturedi&style=for-the-badge&color=4285F4&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 ![divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,12,19,27&height=2)
 
 ## :technologist: &nbsp;Hakkımda
 
-İstinye Üniversitesi Bilgisayar Teknolojisi mezunuyum. Yazılım geliştirme alanında kendimi özellikle **Full-Stack Developer** olarak geliştirmekteyim. Kullanıcı odaklı, sürdürülebilir ve yenilikçi yazılım projelerinde aktif rol alarak yazılım dünyasında değer üretmeyi hedefliyorum. Takım çalışmasına uyum sağlayabilen, problem çözme becerisi yüksek ve öğrenmeye açık bir yapıya sahibim.
+[cite_start]Merhaba, ben Serhat Türedi[cite: 3]. [cite_start]İstinye Üniversitesi Bilgisayar Teknolojisi bölümü öğrencisiyim [cite: 18, 19] [cite_start]ve kendimi ağırlıklı olarak full-stack developer alanında geliştiriyorum[cite: 9]. [cite_start]Takım çalışmasına uyumlu, problem çözme becerisi yüksek ve öğrenmeye daima açık bir yapıya sahibim[cite: 11]. [cite_start]Hedefim; kullanıcı odaklı, sürdürülebilir ve yenilikçi yazılım projelerinde aktif rol alarak teknoloji dünyasında değer üretmektir[cite: 12].
 
 ![divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,12,19,27&height=2)
 
@@ -24,26 +28,14 @@
     <td width="50%" valign="top">
       <h4>:mortar_board: Eğitim</h4>
       <ul>
-        <li><strong>İstinye Üniversitesi</strong><br>Bilgisayar Teknolojisi (Haziran 2025 Mezuniyeti)</li>
-      </ul>
-      <h4>:declassified_badge: Sertifikalar</h4>
-      <ul>
-        <li><strong>Neos Yazılım</strong> — Yazılım Uzmanlığı Sertifikası (Mudanya Üniversitesi)</li>
-        <li><strong>Neos Yazılım</strong> — ICCW Yazılım Uzmanlığı Eğitimi Sertifikası</li>
-        <li><strong>Neos Yazılım</strong> — Katılım Sertifikası</li>
-        <li><strong>English Time</strong> — C1 İngilizce Sertifikası</li>
+        <li><strong>İstinye Üniversitesi</strong> — Bilgisayar Teknolojisi (Mezuniyet: Haziran 2025) [cite: 15, 18, 19]</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>:briefcase: Deneyim</h4>
+      <h4>:briefcase: İş Deneyimi</h4>
       <ul>
-        <li>
-          <strong>Neos Yazılım — Stajyer</strong><br>
-          <i>Mayıs 2023 - Haziran 2023</i>
-          <ul>
-            <li>Ortak bir grup ile <strong>LMS (Learning Management System)</strong> projesi hazırlayarak hem front-end hem back-end süreçlerinde pratik tecrübeler kazandım.</li>
-          </ul>
-        </li>
+        <li><strong>Neos Yazılım</strong> — Stajyer (Mayıs 2023 - Haziran 2023) [cite: 17, 20]</li>
+        <li>Staj sürecinde hem front-end hem back-end süreçlerine dair pratik bilgi ve tecrübe kazandım[cite: 10]. Ortak bir grup ile LMS (Learning Management System) projesi hazırladık[cite: 21].</li>
       </ul>
     </td>
   </tr>
@@ -51,17 +43,22 @@
 
 ![divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,12,19,27&height=2)
 
-## :wrench: &nbsp;Çalışma Alanları
+## :scroll: &nbsp;Sertifikalar
 
 <div align="center">
 
-![Front-End](https://img.shields.io/badge/Front--End_Development-4285F4?style=for-the-badge&logo=html5&logoColor=white)
-![Back-End](https://img.shields.io/badge/Back--End_Development-6366F1?style=for-the-badge&logo=django&logoColor=white)
-![Full-Stack](https://img.shields.io/badge/Full--Stack_Developer-F7931E?style=for-the-badge&logo=javascript&logoColor=white)
+| &nbsp; | Tarih | Sertifika |
+|:------:|:----:|-------|
+| :blue_book: | **Mayıs 2024** | [cite_start]**English Time - C1 İngilizce Sertifikası** [cite: 25] |
+| :green_book: | **Nisan 2023** | [cite_start]**Neos Yazılım - ICCW Yazılım Uzmanlığı Eğitimi** [cite: 25] |
+| :orange_book: | **Nisan 2023** | [cite_start]**Neos Yazılım - Yazılım Uzmanlığı Sertifikası (Mudanya Üniv.)** [cite: 25] |
+| :notebook: | **Nisan 2023** | [cite_start]**Neos Yazılım - Katılım Sertifikası** [cite: 25] |
 
 </div>
 
-## :desktop_computer: &nbsp;Yetenekler & Teknolojiler
+![divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,12,19,27&height=2)
+
+## :desktop_computer: &nbsp;Teknolojiler & Yetenekler
 
 <div align="center">
 
@@ -71,6 +68,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
+[cite_start][cite: 35]
 </div>
 
 ![divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,12,19,27&height=2)
@@ -88,4 +86,16 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=serhaturedi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top Languages" height="170" />
 </div>
 
-![divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,12,19,27&height=120&section=footer)
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=serhaturedi&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae" alt="Activity Graph" width="95%" />
+</div>
+
+<br />
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,19,27&height=120&section=footer)
+
+<p align="center">
+  <a href="mailto:turediserhat@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
